@@ -382,6 +382,7 @@ a.door:hover .k, a.door:focus-visible .k { color: var(--gold); }
   font-size: 1.02rem;
 }
 .night-block .more { color: var(--muted); margin-top: 36px; }
+.night-block .one { color: var(--muted); max-width: 42em; margin: 14px 0 0; }
 
 .status { padding: 76px 0 90px; }
 .status .inner {
@@ -554,3 +555,7 @@ body.doc ul.plain li { margin: 7px 0; }
   .status .inner { padding: 32px 26px 36px; }
   footer.site .grid { grid-template-columns: 1fr; gap: 28px; }
 }
+/* On a phone the name Yamine already leads home, so Terms takes the place of Product. */
+@media (max-width: 480px) { nav.site a[href="/"] { display: none; } }
+/* and the line above the heading stays one line. */
+@media (max-width: 480px) { .hero .eyebrow { letter-spacing: 0.07em; } }
