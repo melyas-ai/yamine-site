@@ -69,16 +69,16 @@
   processing described above.</p>
 
   <h2 id="own-google-cloud">Connecting your own Google Cloud</h2>
-  <p>You can choose to pay Google yourself for place searches. To set that up, Google asks you to give Yamine access to your Google Cloud data. We use that access only to:</p>
+  <p>You can connect your own Google Cloud, so that Google place searches in Yamine run through your own account. To set that up, Google asks you to give Yamine access to your Google Cloud data. We use that access only to:</p>
   <ul class="plain">
-    <li>list your billing accounts and their currency, to find the one that can pay; if there are several, you choose</li>
+    <li>list your billing accounts and their currency, to find the one that can pay; if there are several, or it belongs to a company, you choose</li>
     <li>look for a Yamine Places project you made with us before</li>
     <li>create that one project, or use it again, and link it to that billing account</li>
     <li>switch on Google Places in it and lower its daily limits</li>
     <li>make one key that works only from Yamine's servers</li>
   </ul>
   <p>We change nothing in your other projects, and we do not use the email address Google shows us. We stop using this access when setup ends, and it expires within an hour.</p>
-  <p>While it is connected, only a Google search you choose to make with it goes through your own project, and Google bills you for it.</p>
+  <p>While it is connected, only a Google search you choose to make goes through your own project. Google's own prices and monthly allowance apply, and Google bills you for any charge.</p>
   <p>We keep, encrypted, the key and the names of the project, its key and the billing account. When you disconnect, we stop using the key and delete our copy at once, with the billing account's name. The key itself stays in your own Google project until you delete it there, or let us in once more to delete it for you. So that we clear the right one, we keep the names of the project and its key for up to 30 days, or until it is done, you ask us to forget them, or you delete your account. After that you can still delete the key yourself in Google Cloud.</p>
   <p>We count how many searches you make with it, by kind, so that Yamine can stop at your limit. We keep that count for your billing account until Google's month ends, even if you disconnect or delete your account. We do not keep what you searched for or where.</p>
   <p>We do not sell this information, use it for advertising or use it to train AI. Yamine's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
